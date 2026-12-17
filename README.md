@@ -1,20 +1,35 @@
-# Nordix Fanart/Wallpaper - Digital Artist Metadata Guide
+# Nordix Fanart/Wallpaper
 
 - [**GNU Shared Its Power And Linux Was Born**](GNU-Linux)
 - [**The Forbidden Power - ZFS**](the-forbidden-power-ZFS)
 - [**Tux The Puppet Master**](Tux-the-puppet-master)
+
 ---
 
-## 1. - **Install perl-image-exiftool.**
+## License guide for media
+
+**Install perl-image-exiftool.**
 
 Arch Linux:
 ```bash
 sudo pacman -S perl-image-exiftool
 ```
-
 ---
 
-## 2. - **How to set your license**
+### License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
+The recommended license for artwork in this project.
+
+- **Share** – copy and redistribute in any medium or format
+- **Adapt** – remix, transform, or build upon the material
+- **Use commercially**
+
+**Terms:**
+
+- **Attribution** – give appropriate credit to the author
+- **ShareAlike** – derivatives must be distributed under the same license (CC BY-SA 4.0)   
+
+### **How to set your license**
 
 Write metadata to a single image:
 ```bash
@@ -22,8 +37,8 @@ exiftool -r \
 -XMP-dc:creator="Jimmy Källhagen" \
 -XMP-dc:rights="© 2026 Jimmy Källhagen" \
 -XMP-xmpRights:Marked=True \
--XMP-xmpRights:UsageTerms="CC-BY-NC-4.0" \
--XMP-cc:License="https://creativecommons.org/licenses/by-nc/4.0/" \
+-XMP-xmpRights:UsageTerms="CC BY-SA 4.0" \
+-XMP-cc:License="https://creativecommons.org/licenses/by-sa/4.0/" \   
 -XMP-dc:description="Nordix fanart Linux wallpaper" \
 "/path/to/your/image-folder/image.png"
 ```
@@ -34,8 +49,8 @@ exiftool -r \
 -XMP-dc:creator="Jimmy Källhagen" \
 -XMP-dc:rights="© 2026 Jimmy Källhagen" \
 -XMP-xmpRights:Marked=True \
--XMP-xmpRights:UsageTerms="CC-BY-NC-4.0" \
--XMP-cc:License="https://creativecommons.org/licenses/by-nc/4.0/" \
+-XMP-xmpRights:UsageTerms="CC BY-SA 4.0" \
+-XMP-cc:License="https://creativecommons.org/licenses/by-sa/4.0/" \   
 -XMP-dc:description="Nordix fanart Linux wallpaper" \
 "/path/to/your/image-folder/"
 ```
@@ -48,8 +63,8 @@ exiftool -r -overwrite_original \
 -XMP-dc:creator="Jimmy Källhagen" \
 -XMP-dc:rights="© 2026 Jimmy Källhagen" \
 -XMP-xmpRights:Marked=True \
--XMP-xmpRights:UsageTerms="CC-BY-NC-4.0" \
--XMP-cc:License="https://creativecommons.org/licenses/by-nc/4.0/" \
+-XMP-xmpRights:UsageTerms="CC BY-SA 4.0" \
+-XMP-cc:License="https://creativecommons.org/licenses/by-sa/4.0/" \   
 -XMP-dc:description="Nordix fanart Linux wallpaper" \
 "/path/to/your/image-folder/image.png"
 ```
@@ -60,36 +75,18 @@ exiftool -r -overwrite_original \
 -XMP-dc:creator="Jimmy Källhagen" \
 -XMP-dc:rights="© 2026 Jimmy Källhagen" \
 -XMP-xmpRights:Marked=True \
--XMP-xmpRights:UsageTerms="CC-BY-NC-4.0" \
--XMP-cc:License="https://creativecommons.org/licenses/by-nc/4.0/" \
+-XMP-xmpRights:UsageTerms="CC BY-SA 4.0" \
+-XMP-cc:License="https://creativecommons.org/licenses/by-sa/4.0/" \   
 -XMP-dc:description="Nordix fanart Linux wallpaper" \
 "/path/to/your/image-folder/"
 ```
 
 - Change the info to your own.
 - pick the license you want to use
-- [Example of license](https://creativecommons.org/share-your-work/cclicenses/)
 
 ---
 
-## 3. - **Add a LICENSE.md to your fanart repository**
-- [**Example**](nordix-fanart/LICENSE.md)
-
----
-
-## 4. - **The license "CC-BY-NC-4.0"**
-
-This license means that you may **use, share, and modify** the artwork **for non-commercial purposes only**, as long as you give **credit to the creator**.
-
-All commercial rights remain with the creator.  
-You may **not** use the artwork commercially, such as:
-- selling prints or digital copies  
-- including in advertising  
-- distributing in commercial products
-
----
-
-## 5. - **Show metadata**
+###  **Show metadata**
 
 **IPTC and XMP format**
 ```bash
